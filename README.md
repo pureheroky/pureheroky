@@ -19,7 +19,7 @@ Full-stack developer focused on building scalable applications,
 intuitive interfaces, and products that solve real problems.
 
 - Currently exploring **AI-powered products & developer tools**
-- Mostly working with **TypeScript, React, Next.js & Go**
+- Mostly working with **TypeScript, React, Next.js & Python**
 - Interested in **software architecture & product engineering**
 
 ### tech stack
@@ -33,8 +33,8 @@ intuitive interfaces, and products that solve real problems.
 
 **backend & infrastructure**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
